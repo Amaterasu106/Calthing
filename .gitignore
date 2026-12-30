@@ -4,6 +4,7 @@
 local.properties
 captures/
 *.apk
+!releases/**/*.apk
 *.aab
 *.ap_
 
