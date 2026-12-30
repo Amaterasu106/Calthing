@@ -6,10 +6,12 @@
     <a href="https://github.com/Amaterasu106/Calthing/releases/latest">
       <img src="https://img.shields.io/github/v/release/Amaterasu106/Calthing?style=flat-square&color=D71921" alt="Latest Release" />
     </a>
+    <img src="https://img.shields.io/badge/Package_ID-com.calthing.app-1C1C1C?style=flat-square" alt="Package ID: com.calthing.app" />
     <img src="https://img.shields.io/badge/Android-8.0%2B_(API_26–35)-141414?style=flat-square" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/Permissions-None-1C1C1C?style=flat-square" alt="Zero Permissions" />
     <img src="https://img.shields.io/badge/License-MIT-EAEAEA?style=flat-square" alt="MIT License" />
   </p>
+  <p>Package ID: <code>com.calthing.app</code></p>
 </div>
 
 ---
@@ -31,7 +33,7 @@
 </p>
 
 ## Download
-Grab the latest signed release APK from [Releases](https://github.com/Amaterasu106/Calthing/releases/latest) (`Calthing-v1.0.0.apk`, ~1.4 MB, R8-minified).
+Grab the latest signed release APK from [Releases](https://github.com/Amaterasu106/Calthing/releases/latest) (`Calthing-v1.0.0.apk`, package ID `com.calthing.app`, ~1.4 MB, R8-minified).
 
 ## Build From Source
 Requires JDK 17+ and Android SDK Platform 35:
