@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calthing</string>
+    <string name="brand_header">CALC(1)</string>
+    <string name="micro_label">DOT//MATRIX</string>
+    <string name="cd_divide">Divide</string>
+    <string name="cd_multiply">Multiply</string>
+    <string name="cd_subtract">Subtract</string>
+    <string name="cd_add">Add</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_plus_minus">Plus Minus</string>
+    <string name="cd_percent">Percent</string>
+    <string name="cd_all_clear">All Clear</string>
+    <string name="cd_decimal">Decimal Point</string>
+    <string name="cd_equals">Equals</string>
+    <string name="cd_toggle_history">Toggle History</string>
+    <string name="cd_toggle_theme">Toggle Theme</string>
+    <string name="cd_clear_history">Clear History</string>
+    <string name="history_title">HISTORY</string>
+    <string name="history_clear">CLEAR</string>
+    <string name="history_empty">NO RECORDS YET</string>
+    <string name="copied_to_clipboard">COPIED TO CLIPBOARD</string>
+    <string name="history_cleared">HISTORY CLEARED</string>
+    <string name="undo">UNDO</string>
+</resources>
